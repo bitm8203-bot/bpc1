@@ -34,3 +34,20 @@ git push origin main
 git pull origin main
 
 git checkout commitid
+
+
+
+
+
+ls (listing the directory)
+pwd
+touch bpc.txt(touch create a new file)
+
+
+
+
+
+
+
+
+
